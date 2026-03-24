@@ -1,0 +1,32 @@
+a:hover,
+button:hover {
+  color: greenyellow;
+}
+
+a:visited {
+  color: palevioletred;
+}
+li:first-child {
+  background-color: greenyellow;
+}
+
+p:first-child {
+  background-color: pink;
+}
+
+p:last-child {
+  background-color: red;
+}
+
+input:focus {
+  background-color: blueviolet;
+  color: aqua;
+}
+
+li:nth-child(5n) {
+  background-color: grey;
+}
+
+p:not(.bold) {
+  color: chocolate;
+}

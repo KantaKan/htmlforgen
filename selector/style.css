@@ -1,0 +1,19 @@
+p span {
+  color: blue;
+  font-weight: bolder;
+}
+
+div h1 {
+}
+
+li > span {
+  color: chartreuse;
+}
+
+h1 + p {
+  text-decoration: underline red;
+}
+
+h1 ~ p {
+  border: 4px greenyellow solid;
+}
